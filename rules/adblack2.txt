@@ -1,7 +1,7 @@
 # 内容: 🚫 广告过滤 规则集
 # 备注: 以anti-AD为基础，添加自用规则，原作者: https://anti-ad.net/
-# 更新: 2026年12月17日09:39:45
-# 数量: 102815条
+# 更新: 2026年12月18日08:01:04
+# 数量: 102813条
 .000491b06a.com
 .000dn.com
 .0013.cc
@@ -84389,14 +84389,12 @@
 .ai.m.taobao.com
 .ai.taobao.com
 .c-adash.m.taobao.com
-.click.tz.simba.taobao.com
 .dsp.simba.taobao.com
 .fav.simba.taobao.com
 .g.click.taobao.com
 .h-adashx4yt.ut.taobao.com
 .m-adash.m.taobao.com
 .m.simba.taobao.com
-.mclick.simba.taobao.com
 .nbsdk-baichuan.taobao.com
 .openjmacs.m.taobao.com
 .pindao.huoban.taobao.com
